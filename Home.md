@@ -51,5 +51,6 @@ PUSHER_APP_CLUSTER=mt1
 MIX_PUSHER_APP_KEY="${PUSHER_APP_KEY}"
 
 ---------------------------------------------------------------------------------------------------
-5)  npm install ( el te configura el ambiente de trabajo para vue)
-5.1) para correr es: npm run watch
+5)  npm install ( el te configura el ambiente de trabajo para vue).
+
+5.1) para correr es: npm run watch.
