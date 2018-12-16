@@ -1,5 +1,5 @@
-Welcome to the pingpong wiki!
-explicar como llevar a ejercutar el proyecto
+¿Como llevar a ejercutar el proyecto?
+Los pasos son los siguientes
 1 paso clonar el proyecto en git:
 https://github.com/ramc256/pingpong.git
 
