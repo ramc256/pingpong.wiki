@@ -3,7 +3,8 @@ explicar como llevar a ejercutar el proyecto
 1 paso clonar el proyecto en git:
 https://github.com/ramc256/pingpong.git
 
-2) descargar composer
+2) descargar composer.
+
 2.1)para instalarlo seria composer install
 
 3) php artisan key:generate
@@ -50,5 +51,5 @@ PUSHER_APP_CLUSTER=mt1
 MIX_PUSHER_APP_KEY="${PUSHER_APP_KEY}"
 
 ---------------------------------------------------------------------------------------------------
-4)  npm install ( el te configura el ambiente de trabajo para vue)
-4.1) para correr es: npm run watch
+5)  npm install ( el te configura el ambiente de trabajo para vue)
+5.1) para correr es: npm run watch
