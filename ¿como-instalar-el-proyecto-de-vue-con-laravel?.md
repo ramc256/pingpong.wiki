@@ -1,7 +1,7 @@
 ¿Como llevar a ejercutar el proyecto?
 Los pasos son los siguientes:
 ------------------------------------------------------------------------------------------------------------------------
-1 paso clonar el proyecto en git:
+1.  paso clonar el proyecto en git ->
 https://github.com/ramc256/pingpong.git
 ------------------------------------------------------------------------------------------------------------------------
 2) descargar composer en la pagina de composer: https://getcomposer.org/
