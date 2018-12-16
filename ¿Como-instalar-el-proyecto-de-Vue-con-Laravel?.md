@@ -9,8 +9,8 @@ https://github.com/ramc256/pingpong.git
 -----------------------------------------------------------------------------------------------------------------------
 3) dentro del proyecto ejecutas el comando ->  php artisan key:generate
 -----------------------------------------------------------------------------------------------------------------------
-4) en el proyecto hay un archivo llamado .env.example, renombrar como .env
--------------------------------------------------------------------------------------6---------------------------------
+4) en el proyecto hay un archivo llamado .env.example, renombrar como .env y guardarlo
+----------------------------------------------------------------------------------------------------------------------
 5) dentro del proyecto en consola ejecutas el comando: npm install ( el te configura el ambiente de trabajo para vue).
 --------------------------------------------------------------------------------------------------------------------
 6) levantar el proyecto en el comando: php artisan serve
