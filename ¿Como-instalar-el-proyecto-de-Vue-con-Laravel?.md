@@ -5,11 +5,13 @@ Los pasos son los siguientes:
 https://github.com/ramc256/pingpong.git
 ------------------------------------------------------------------------------------------------------------------------
 2) descargar composer en la pagina de composer: https://getcomposer.org/
-2.1)para instalarlo seria dentro del proyecto : composer install
+
+2.1)Instalarlo dentro del proyecto : composer install
 -----------------------------------------------------------------------------------------------------------------------
 3) dentro del proyecto ejecutas el comando ->  php artisan key:generate
 -----------------------------------------------------------------------------------------------------------------------
-4) en el proyecto hay un archivo llamado .env.example, copias y pegar lo que contiene el archivo y lo guardas como .env
-lo que contenido del archivo 
----------------------------------------------------------------------------------------------------
+4) en el proyecto hay un archivo llamado .env.example, renombrar como .env
+-------------------------------------------------------------------------------------6---------------------------------
 5) dentro del proyecto en consola ejecutas el comando: npm install ( el te configura el ambiente de trabajo para vue).
+--------------------------------------------------------------------------------------------------------------------
+6) levantar el proyecto en el comando: php artisan serve
