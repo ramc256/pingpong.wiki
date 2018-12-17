@@ -1,4 +1,4 @@
-¿Como llevar a ejercutar el proyecto?
+¿Como llevar acabo la ejecución del proyecto?
 Los pasos son los siguientes:
 ------------------------------------------------------------------------------------------------------------------------
 1.  paso clonar el proyecto en git ->
